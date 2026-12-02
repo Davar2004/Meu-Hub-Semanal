@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meu Hub Semanal</string>
+    <string name="widget_name">Meu Hub — Hoje</string>
+    <string name="widget_description">Mostra o treino do dia, hábitos e tarefas pendentes do Meu Hub Semanal.</string>
+</resources>
