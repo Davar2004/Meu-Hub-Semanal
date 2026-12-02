@@ -202,9 +202,9 @@ class HubWidgetProvider : AppWidgetProvider() {
                 val title = t.optString("title", "")
                 val priority = t.optString("priority", "media")
                 val bullet = if (priority == "alta") "🔴 " else "• "
-                if (i > 0) sb.append("
-")
-                sb.append(bullet).append(title)
+                if (i > 0) sb.appendLine()
+             sb.append(bullet)
+             sb.append(title)
             }
             views.setTextViewText(R.id.widget_tasks, sb.toString())
         }
